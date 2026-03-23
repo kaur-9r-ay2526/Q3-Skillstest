@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cine Sophia Tickets</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<center><div class="container">
+  <div class="card">
+    <h2>CINE SOPHIA TICKETS</h2>
+
+    <div class="section">
+      <label>STUDENT DETAILS</label>
+      <input type="text" id="name" value="Juan Dela Cruz">
+    </div>
+      
+    
+    <div class="section">
+      <label>TICKET SELECTION</label>
+      <p>Quantity (₱250.00 each)</p>
+      <input type="number" id="quantity" value="3" min="1">
+    </div>
+
+    <div class="section payment-box">
+      <label>PAYMENT DETAILS</label>
+      <hr>
+
+      <div class="row">
+        <span>Subtotal:</span>
+        <span id="subtotal">₱750.00</span>
+      </div>
+
+      <div class="row">
+        <span>Admin Fee:</span>
+        <span>₱50.00</span>
+      </div>
+
+      <div class="row total">
+        <span>Total:</span>
+        <span id="total">₱800.00</span>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button onclick="completeRegistration()">Complete Registration</button>
+      <button onclick="resetForm()">Reset</button>
+    </div>
+
+  </div>
+</div>
+</center>
+
+<script src="main.js"></script>
+</body>
+</html>
